@@ -74,7 +74,7 @@ Combining outsiders and insiders lets me check clarity and relevance. The pendin
 - **Both** pointed toward clarity for an outside audience: spell out names, add dates, and make the logic visible.
 
 ### Conflicting feedback
-- The colors were praised, but the MSPPM student also suggested *reducing* color (gray) for less important parts. I resolved this by **keeping color for confirmed, important information** and using **gray for pending or secondary information**, so the variety still serves the meaning.
+- The colors were praised, but the MSPPM student also suggested using gray for less important parts. I resolved this by using gray for the Giving Day funds which we have not officially raised yet.
 
 ### Pending interviews
 Two additional reviews are in progress. I'll add their findings here and note where they agree or disagree with the first two.
@@ -85,15 +85,13 @@ Two additional reviews are in progress. I'll add their findings here and note wh
 | Feedback | Change |
 |---|---|
 | Club acronyms unclear | Spelled out every club name: SPIRIT (the Black Student Union), NSBE (National Society of Black Engineers), AfroGSA (African Graduate Student Association), LGSA (Latino Graduate Student Association), YALA (Young African Leaders) |
-| Order not clearly justified | Reordered the steps by **calendar**: May (Faculty Advisor, CMBAA) → August (JFC, Student Involvement & Traditions) → by Sept 20 (REACH + Authorized Signer training) |
+| Order not clearly justified | Reordered the steps by calendar: May (Faculty Advisor, CMBAA) → August (JFC, Student Involvement & Traditions) → by Sept 20 (REACH + Authorized Signer training) |
 | Dates missing | Added a date tag to every step |
 | Orange drew too much attention | Changed the pending Giving Day flow on the Money Map from orange to **gray**, so confirmed money stands out |
 
 ### Planned for Part III
-- **Make Step 6 self-explanatory.** Add a short label right on the visual, such as *"Step 6 · Ongoing: keep in touch all year,"* and a transition note where the road becomes the loop, so the change in form reads as "this step never ends" instead of "this is different for no reason." I'll also test a version where Step 6 uses the same gold star style as Steps 1–5, so the map is consistent.
-- **Add takeaway headlines** to each visual (for example, "5 stops, May → Sept: who to meet first" and "$8,150 still available to plan") so the main point is clear at a glance, especially in a one-minute presentation.
-- **Make presentation versions** with larger labels and fewer words for slides, and keep the detailed versions on my portfolio.
-- **Apply the gray principle more broadly**, using gray for secondary details such as sub-contacts and past spending, so the eye goes to the main steps first.
+- **Make Step 6 self-explanatory.** Add a short label right on the visual, such as "Step 6 · Ongoing: keep in touch all year," and a note, so the change reads as "this step never ends" instead of "this is different for no reason." 
+- **Add 2-3 visualizations** one idea is a map of where these resources are located on campus, another idea is to create a year at a glance visualization, and the other idea is to create a constellation map of stars to highlight importance of partnerships based on star size.
 - **Use the pending interviews** to confirm whether the new date order and full names solve the confusion, and whether insiders think any steps are missing.
 # User research 
 
