@@ -31,12 +31,12 @@ Combining outsiders and insiders lets me check clarity (can anyone understand it
 > "Thanks for taking a few minutes. I'm working on a data story for future BGSO leaders about who to connect with and how BGSO is funded. I'm testing the design, not you, so there are no wrong answers. Please think out loud as you look."
 
 **Questions**
-- "What worked well for you?"
-- "What was confusing or didn't work?"
-- "What questions do you still have?"
-- "Does this remind you of any other visuals or designs you've seen?"
-- "What do you think this is showing? What's the main takeaway?"
-- Money Map: "Where does most of BGSO's money come from? How much has been spent? Which part isn't confirmed yet?"
+- What worked well for you?
+- What was confusing or didn't work?
+- What questions do you still have?
+- Does this remind you of any other visuals or designs you've seen?
+- What do you think this is showing? What's the main takeaway?
+- Money Map: Where does most of BGSO's money come from? How much has been spent? Which part isn't confirmed yet?
 
 ## d. Findings
 
