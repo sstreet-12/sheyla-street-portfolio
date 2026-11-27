@@ -19,7 +19,7 @@ I chose interviewees in two groups:
    - *Completed:* a second year MISM student, a first year MSPPM student (in-class critique, November 24, 2026), second year MSPPM student, second year MAAM student 
 2. **Inside viewers (pending):** current **BGSO E-Board members**. They know BGSO's real processes, so they test whether the content is accurate, complete, and useful to the people who would actually follow the road, and whether any steps, people, or partners are missing.
 
-Combining outsiders and insiders lets me check clarity and relevance. The pending outside viewers will also show whether the changes I've already made (full club names, dates, calendar order, gray for pending funds) fixed the confusion from the first critique.
+Combining outsiders and insiders lets me check clarity (can anyone understand it?) and relevance (does it help the people it's for?).
 
 ## Research questions
 1. Can a viewer understand the order of steps on the Resource Map without explanation?
@@ -79,7 +79,8 @@ Combining outsiders and insiders lets me check clarity and relevance. The pendin
 | Order not clearly justified | Reordered the steps by calendar: May (Faculty Advisor, CMBAA) → August (JFC, Student Involvement & Traditions) → by Sept 20 (REACH + Authorized Signer training) |
 | Dates missing | Added a date tag to every step |
 | Orange drew too much attention | Changed the pending Giving Day flow on the Money Map from orange to **gray**, so confirmed money stands out |
-Finally, I drafted a Shorthand storyboard themed "Follow the Golden Road," which aims to frame onboarding as game levels and fit a 1-minute presentation.
+| Internal Feedback: need final output | I drafted a Shorthand storyboard themed "Follow the Golden Road," which aims to frame onboarding as game levels and fit a 1-minute presentation. |
+
 
 ### Planned for Part III
 - **Make Step 6 self-explanatory.** Add a short label right on the visual, such as "Step 6 · Ongoing: keep in touch all year," and a note, so the change reads as "this step never ends" instead of "this is different for no reason." 
