@@ -74,12 +74,13 @@ Combining outsiders and insiders lets me check clarity (can anyone understand it
 
 ### Already implemented
 | Feedback | Change |
+
 |---|---|
 | Club acronyms unclear | Spelled out every club name: SPIRIT (the Black Student Union), NSBE (National Society of Black Engineers), AfroGSA (African Graduate Student Association), LGSA (Latino Graduate Student Association), YALA (Young African Leaders) |
 | Order not clearly justified | Reordered the steps by calendar: May (Faculty Advisor, CMBAA) → August (JFC, Student Involvement & Traditions) → by Sept 20 (REACH + Authorized Signer training) |
 | Dates missing | Added a date tag to every step |
-| Orange drew too much attention | Changed the pending Giving Day flow on the Money Map from orange to **gray**, so confirmed money stands out |
-| Internal Feedback: need final output | I drafted a Shorthand storyboard themed "Follow the Golden Road," which aims to frame onboarding as game levels and fit a 1-minute presentation. |
+| Orange drew too much attention | Changed the pending Giving Day flow on the Money Map from orange to gray, so confirmed money stands out |
+| Internal feedback: need a final output | Drafted a Shorthand storyboard themed "Follow the Golden Road," which frames onboarding as game levels and fits a one-minute presentation |
 
 
 ### Planned for Part III
