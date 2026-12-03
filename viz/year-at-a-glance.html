@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BGSO Year at a Glance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fbf6e9; --ink:#2f2c27; --soft:#5a544a; --purple:#4a2a70; --purple-pencil:#7a52b3;
+    --gold:#f2b705; --gold-soft:#ffe27a; --gold-edge:#b8860b; --blue:#1f3f78; --gray:#cfc8bb; --gray-edge:#a59d8f;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--paper);color:var(--ink);font-family:'Patrick Hand',cursive}
+  .wrap{max-width:1100px;margin:0 auto;padding:20px 22px 24px}
+  h1{font-family:'Gochi Hand',cursive;color:var(--purple);font-size:clamp(32px,5vw,52px);line-height:1;margin:0}
+  .sub{font-size:clamp(16px,2vw,20px);color:var(--soft);margin:8px 0 14px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+  .chip{font-family:'Patrick Hand',cursive;font-size:17px;color:var(--ink);background:transparent;cursor:pointer;
+    border:2px solid var(--gray-edge);padding:6px 14px;min-height:40px;
+    border-radius:255px 14px 225px 14px/14px 225px 14px 255px}
+  .chip[aria-pressed="true"]{background:var(--gold-soft);border-color:var(--gold-edge);color:#5a3a00}
+  .chip:focus-visible,.stop:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  svg{display:block;width:100%;height:auto;min-width:760px}
+  .scroller{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .stop{cursor:pointer}
+  .stop:focus{outline:none}
+  .mlabel{font-family:'Gochi Hand',cursive;font-size:24px;fill:var(--ink)}
+  .count{font-family:'Patrick Hand',cursive;font-size:16px;fill:var(--soft)}
+  .ann{font-family:'Patrick Hand',cursive;font-size:19px;fill:var(--purple-pencil)}
+  .ann.plan{fill:#3f8f2a}
+  .mk.p{color:#3f8f2a;font-size:16px}
+  .card{margin-top:6px;padding:14px 20px 16px;background:rgba(255,253,245,.85);border:2px solid #7a6a55;min-height:200px;
+    border-radius:255px 14px 225px 14px/14px 225px 14px 255px}
+  .card h2{font-family:'Gochi Hand',cursive;font-size:30px;color:#8a4b00;margin:0 0 6px}
+  .card h2 small{font-family:'Patrick Hand',cursive;font-size:18px;color:var(--soft);margin-left:8px}
+  .card ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .card li{display:flex;align-items:baseline;gap:10px;font-size:19px;line-height:1.25}
+  .mk{flex:0 0 auto;width:14px;text-align:center}
+  .mk.h{color:var(--purple-pencil);font-size:16px}
+  .mk.e{color:var(--gold-edge);font-size:17px}
+  .tag{display:inline-block;font-size:15px;color:var(--blue);border:1.5px solid #8aa3cf;border-radius:10px;padding:0 7px;margin-left:4px;white-space:nowrap}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:12px;font-size:16px;color:var(--soft)}
+  .legend b{font-weight:normal;color:var(--ink)}
+  .src{margin-top:6px;font-size:14px;color:#7a7266}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>BGSO Year at a Glance</h1>
+  <p class="sub">Our year starts in March, when the new E-Board is elected. Click below for events based on months, handoff/planning, and partnerships.</p>
+
+  <div class="chips" role="group" aria-label="Highlight months">
+    <button class="chip" data-filter="all" aria-pressed="true">All months</button>
+    <button class="chip" data-filter="h" aria-pressed="false">Leadership handoff &amp; planning</button>
+    <button class="chip" data-filter="p" aria-pressed="false">Events with partners</button>
+  </div>
+
+  <div class="scroller"><svg id="trail" viewBox="0 0 1200 275" role="group" aria-label="Twelve months from March to February">
+    <defs>
+      <filter id="pencil" x="-5%" y="-20%" width="110%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="4" result="wob"/>
+        <feDisplacementMap in="SourceGraphic" in2="wob" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+        <feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="1" seed="7" result="grain"/>
+        <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.2 0 0 0 1.85" result="g2"/>
+        <feComposite in="d" in2="g2" operator="in"/>
+      </filter>
+      <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <line x1="0" y1="0" x2="0" y2="6" stroke="#f2b705" stroke-width="2.8"/>
+      </pattern>
+    </defs>
+    <g filter="url(#pencil)">
+      <path id="handoffBracket" d="" fill="none" stroke="#7a52b3" stroke-width="2.5" stroke-linecap="round"/>
+      <path id="planBracket" d="" fill="none" stroke="#3f8f2a" stroke-width="2.5" stroke-linecap="round"/>
+      <path id="road" d="" fill="none" stroke="#e9d58a" stroke-width="22" stroke-linecap="round"/>
+      <path id="roadEdge" d="" fill="none" stroke="#c9a227" stroke-width="2" stroke-dasharray="14 8" stroke-linecap="round"/>
+      <g id="stops"></g>
+    </g>
+    <text class="ann" id="handoffLabel" x="0" y="26" text-anchor="middle">Handoff</text>
+    <text class="ann plan" id="planLabel" x="0" y="26" text-anchor="middle">Planning</text>
+    <g id="labels"></g>
+  </svg></div>
+
+  <section class="card" id="card" aria-live="polite"></section>
+
+  <div class="legend">
+    <span><b class="mk e">★</b> Event</span>
+    <span><span class="tag">Partner</span></span>
+  </div>
+</div>
+
+<script>
+const H="h", P="p", E="e";
+const MONTHS=[
+ {m:"Mar",full:"March",ev:[[E,"General Body meeting"],[H,"Election for the new E-Board"]]},
+ {m:"Apr",full:"April",ev:[[H,"First joint event for the new and outgoing E-Boards"],[E,"Voter registration drive for the primary election",["BPEP"]]]},
+ {m:"May",full:"May",ev:[[E,"Graduation celebration"],[P,"Meet with advisors and offices to prepare for next year (see the Resource Map)"]]},
+ {m:"Jun",full:"June",ev:[[P,"Two E-Board meetings to plan the next school year"]]},
+ {m:"Jul",full:"July",ev:[[P,"Two E-Board meetings to plan the next school year"]]},
+ {m:"Aug",full:"August",ev:[[P,"Meet with advisors and offices (see the Resource Map)"],[E,"Club fair"],[E,"El Cookout"]]},
+ {m:"Sep",full:"September",ev:[[E,"First happy hour"],[E,"AfroLatinidad celebration for Hispanic Heritage Month",["LGSA","CSC","Tartan Salsa"]],[E,"Sound bath with Heinz staff for Suicide Prevention Month"]]},
+ {m:"Oct",full:"October",ev:[[E,"Graduate student panel",["SPIRIT"]],[E,"Thriving in Grad School",["NSBE","AfroGSA"]],[E,"Voter registration drive",["BPEP"]],[E,"Soergel Orchards outing"]]},
+ {m:"Nov",full:"November",ev:[[E,"Election Day volunteering",["BPEP"]],[E,"Grad Student of Excellence Dinner"],[E,"Mixer",["BBA","RCMBA"]]]},
+ {m:"Dec",full:"December",ev:[[E,"Holiday party",["AfroGSA"]]]},
+ {m:"Jan",full:"January",ev:[[E,"General Body meeting"],[E,"Vision board event"]]},
+ {m:"Feb",full:"February",ev:[[E,"Lovers & Friends"],[E,"Fence painting",["SPIRIT","NSBE","YALA","AfroGSA"]],[E,"African & African American moderated discussion",["AfroGSA","SPIRIT","YALA"]],[E,"Joint Black History Month event",["BGSA"]]]}
+];
+const NS="http://www.w3.org/2000/svg";
+const X0=70, X1=1130, Y=155, AMP=26;
+const xs=MONTHS.map((_,i)=>X0+i*(X1-X0)/11);
+const yAt=x=>Y+AMP*Math.sin((x-X0)/(X1-X0)*Math.PI*3);
+// road
+let d=`M${X0-30},${yAt(X0)}`;
+for(let x=X0-30;x<=X1+30;x+=10){d+=` L${x},${yAt(Math.max(X0,Math.min(X1,x))).toFixed(1)}`}
+document.getElementById("road").setAttribute("d",d);
+document.getElementById("roadEdge").setAttribute("d",d);
+// handoff bracket over Mar–Aug
+const by=34;
+function bracket(id,lid,x0,x1){
+  document.getElementById(id).setAttribute("d",`M${x0},${by+12} Q${x0},${by} ${x0+14},${by} L${x1-14},${by} Q${x1},${by} ${x1},${by+12}`);
+  const l=document.getElementById(lid); l.setAttribute("x",(x0+x1)/2); l.setAttribute("y",by-8);
+}
+bracket("handoffBracket","handoffLabel",xs[0]-30,xs[2]-6);
+bracket("planBracket","planLabel",xs[2]+6,xs[5]+30);
+
+function starPath(cx,cy,R,r){let p="";for(let k=0;k<10;k++){const a=(-90+k*36)*Math.PI/180,rr=k%2?r:R;p+=(k?"L":"M")+(cx+rr*Math.cos(a)).toFixed(1)+","+(cy+rr*Math.sin(a)).toFixed(1)}return p+"Z"}
+const stopsG=document.getElementById("stops"), labelsG=document.getElementById("labels");
+const stops=MONTHS.map((mo,i)=>{
+  const x=xs[i], y=yAt(x);
+  const g=document.createElementNS(NS,"g");
+  g.setAttribute("class","stop"); g.setAttribute("tabindex","0"); g.setAttribute("role","button");
+  g.setAttribute("aria-label",`${mo.full}: ${mo.ev.length} event${mo.ev.length>1?"s":""}`);
+  const halo=document.createElementNS(NS,"circle"); halo.setAttribute("cx",x);halo.setAttribute("cy",y);halo.setAttribute("r",36);
+  halo.setAttribute("fill","none");halo.setAttribute("stroke","#7a52b3");halo.setAttribute("stroke-width","3");halo.setAttribute("opacity","0");
+  const hit=document.createElementNS(NS,"circle"); hit.setAttribute("cx",x);hit.setAttribute("cy",y);hit.setAttribute("r",40);hit.setAttribute("fill","transparent");
+  const fill=document.createElementNS(NS,"path"); fill.setAttribute("d",starPath(x,y,27,12));
+  const hatch=document.createElementNS(NS,"path"); hatch.setAttribute("d",starPath(x,y,27,12)); hatch.setAttribute("fill","url(#hatch)");
+  const edge=document.createElementNS(NS,"path"); edge.setAttribute("d",starPath(x,y,27,12)); edge.setAttribute("fill","none"); edge.setAttribute("stroke-width","2.6"); edge.setAttribute("stroke-linejoin","round");
+  g.append(hit,halo,fill,hatch,edge); stopsG.append(g);
+  const t=document.createElementNS(NS,"text"); t.setAttribute("x",x);t.setAttribute("y",y+(i%2?-44:58));t.setAttribute("text-anchor","middle");t.setAttribute("class","mlabel");t.textContent=mo.m;
+  const c=document.createElementNS(NS,"text"); c.setAttribute("x",x);c.setAttribute("y",y+(i%2?-24:78));c.setAttribute("text-anchor","middle");c.setAttribute("class","count");c.textContent=`${mo.ev.length} event${mo.ev.length>1?"s":""}`;
+  if(i%2){ // label above for odd months: swap order so count sits closer to star
+    t.setAttribute("y",y-58); c.setAttribute("y",y-38);
+  }
+  labelsG.append(t,c);
+  const pick=()=>select(i);
+  g.addEventListener("click",pick);
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}});
+  return {g,halo,fill,hatch,edge,t,c};
+});
+let selected=0, filter="all";
+const match=(mo)=>filter==="all"||(filter==="h"?mo.ev.some(e=>e[0]===H||e[0]===P):mo.ev.some(e=>e[2]&&e[2].length));
+function paint(){
+  MONTHS.forEach((mo,i)=>{
+    const s=stops[i], on=match(mo), sel=i===selected;
+    s.fill.setAttribute("fill", on? (sel?"#f2b705":"#ffe27a") : "#e6e1d6");
+    s.hatch.setAttribute("opacity", on? (sel?".9":".55") : "0");
+    s.edge.setAttribute("stroke", on? "#b8860b" : "#a59d8f");
+    s.halo.setAttribute("opacity", sel?"1":"0");
+    s.t.style.opacity=s.c.style.opacity= on?1:.45;
+    s.g.setAttribute("aria-pressed", sel?"true":"false");
+  });
+  const mo=MONTHS[selected];
+  const items=mo.ev.map(([k,txt,tags])=>{
+    const show=filter==="all"||(filter==="h"&&(k===H||k===P))||(filter==="p"&&tags&&tags.length);
+    const tagHtml=(tags||[]).map(t=>`<span class="tag">${t}</span>`).join("");
+    return `<li style="opacity:${show?1:.4}"><span class="mk ${k}">${k===E?"★":"●"}</span><span>${txt}${tagHtml?" with "+tagHtml:""}</span></li>`;
+  }).join("");
+  document.getElementById("card").innerHTML=`<h2>${mo.full}<small>${mo.ev.length} event${mo.ev.length>1?"s":""}</small></h2><ul>${items}</ul>`;
+}
+function select(i){selected=i;paint()}
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{
+  filter=b.dataset.filter;
+  document.querySelectorAll(".chip").forEach(o=>o.setAttribute("aria-pressed",o===b?"true":"false"));
+  if(!match(MONTHS[selected])){const j=MONTHS.findIndex(match); if(j>=0) selected=j}
+  paint();
+}));
+paint();
+</script>
+</body>
+</html>
