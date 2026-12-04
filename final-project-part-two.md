@@ -62,7 +62,6 @@ Combining outsiders and insiders lets me check clarity (can anyone understand it
 - **Wanted to know where the map came from:** whether the roadmap already existed in BGSO or came from my experience as president. *"A citation and short description would help."*
 - **Inspiration:** *"Use data analytics to create communities!"*
 ### Consistent feedback
-- **All** viewers were confused by **Step 6** and why it looked different.
 - **All** liked the colors and overall look.
 - **All** pointed toward clarity for an outside audience: spell out names, add dates, and make the logic visible.
 
