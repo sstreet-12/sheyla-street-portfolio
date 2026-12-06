@@ -6,8 +6,6 @@
 Interactive Year at a Glance (also embedded in the story): [BGSO Year at a Glance](https://sstreet-12.github.io/sheyla-street-portfolio/viz/year-at-a-glance.html)
 
 
-Text here!
-
 # Changes made since Part II
 Since Part II, I added two new visualizations and refined the existing two. The biggest change came straight from my interviews: three of four reviewers were confused by Step 6, the club network at the end of the Resource Map. This step looked differently from the other steps. Instead of forcing it to fit, I removed it from the Resource Map and gave partnerships its own visualization, the Partner Constellation. It places BGSO at the center and its 11 partners on rings: the closer the star, the more often we collaborate. The key separates CMU organizations from external partners.
 
