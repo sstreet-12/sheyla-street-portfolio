@@ -3,7 +3,7 @@
 
 > Important note: this template includes major elements of Part I, but the instructions on Canvas are the authoritative source.  Make sure to read through the assignment page and review the rubric to confirm you have everything you need before submitting.  When done, delete these instructions before submitting.
 
-# Outline
+# Final Project Outline
 ## Summary
 
 The Black Graduate Student Organization (BGSO) at Carnegie Mellon only exists as long as students are willing to lead it. In spring 2026, it almost didn't. The outgoing E-Board was disjointed, all of its members were graduating, and no election had been held to choose new leaders. When I asked about the organization's future, the outgoing president told me, *"BGSO will exist if you don't want to take leadership, but just in a different form."* In other words, it might not exist at all. I stepped up as president out of a sense of duty, which meant recruiting an entire E-Board on my own over the summer, on short notice, with no handoff and no map of who to talk to or where the money comes from.
